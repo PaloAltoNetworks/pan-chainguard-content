@@ -571,7 +571,7 @@ LWGMfsDKTpl4W8Wr5s2nmS0u5Q/DuAG3Ic0SncKVQCyz11h8QxKPf+FIV3CGSdhc
 166zNDvQEXFiMVWd09r1cB5n+ik195nfLv93ws1PKvhz9jZZNSHo8VM3hnZ/wSgX
 qLTMI9dEY+X8n8682bLBgChIEhdVumw=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M01","Amazon Root CA 1","Amazon","Amazon RSA 2048 M01","Amazon","077312380B9D6688A33B1ED9BF9CCDA68E0E0F","5338EBEC8FB2AC60996126D3E76AA34FD0F3318AC78EBB7AC8F6F1361F484B33","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M01","Amazon Root CA 1","Amazon","Amazon RSA 2048 M01","Amazon","077312380B9D6688A33B1ED9BF9CCDA68E0E0F","5338EBEC8FB2AC60996126D3E76AA34FD0F3318AC78EBB7AC8F6F1361F484B33","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIEXjCCA0agAwIBAgITB3MSOAudZoijOx7Zv5zNpo4ODzANBgkqhkiG9w0BAQsF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjEyOFoXDTMwMDgyMzIyMjEyOFowPDEL
@@ -597,7 +597,7 @@ hcmeyfhQP7Z+iKHvyoQGi1C0ClymHETx/chhQGDyYSWqB/THwnN15AwLQo0E5V9E
 SJlbe4mBlqeInUsNYugExNf+tOiybcrswBy8OFsd34XOW3rjSUtsuafd9AWySa3h
 xRRrwszrzX/WWGm6wyB+f7C4
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M02","Amazon Root CA 1","Amazon","Amazon RSA 2048 M02","Amazon","0773124A4BCBD44EC7B53BEAF194842D3A0FA1","B0F330A31A0C50987E1C3A7BB02C2DDA682991D3165B517BD44FBA4A6020BD94","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M02","Amazon Root CA 1","Amazon","Amazon RSA 2048 M02","Amazon","0773124A4BCBD44EC7B53BEAF194842D3A0FA1","B0F330A31A0C50987E1C3A7BB02C2DDA682991D3165B517BD44FBA4A6020BD94","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIEXjCCA0agAwIBAgITB3MSSkvL1E7HtTvq8ZSELToPoTANBgkqhkiG9w0BAQsF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjUzMFoXDTMwMDgyMzIyMjUzMFowPDEL
@@ -623,7 +623,7 @@ JqIRZhMbgAfp7O7FUwFIb7UIspogZSKxPIWJpxiPo3TcBambbVtQOcNRWz5qCQdD
 slI2yayq0n2TXoHyNCLEH8rpsJRVILFsg0jc7BaFrMnF462+ajSehgj12IidNeRN
 4zl+EoNaWdpnWndvSpAEkq2P
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M03","Amazon Root CA 1","Amazon","Amazon RSA 2048 M03","Amazon","0773124CD406D267C0991CDD299A9F38317985","BF8A69027BCC8D2D42A6E6D25BDD4873F6A34B8F90EDF07E86C5D6916DA0B933","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M03","Amazon Root CA 1","Amazon","Amazon RSA 2048 M03","Amazon","0773124CD406D267C0991CDD299A9F38317985","BF8A69027BCC8D2D42A6E6D25BDD4873F6A34B8F90EDF07E86C5D6916DA0B933","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIEXjCCA0agAwIBAgITB3MSTNQG0mfAmRzdKZqfODF5hTANBgkqhkiG9w0BAQsF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYwNFoXDTMwMDgyMzIyMjYwNFowPDEL
@@ -649,7 +649,7 @@ xDSJMU/gNJz17D8ArPN3ngnyZ2TwepJ0uBINz3G5te2rdFUF4i4Y3Bb7FUlHDYm4
 u8aIRGpk2ZpfXmxaoxnbIBZRvGLPSUuPwnwoUOMsJ8jirI5vs2dvchPb7MtI1rle
 i02f2ivH2vxkjDLltSpe2fiC
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M04","Amazon Root CA 1","Amazon","Amazon RSA 2048 M04","Amazon","0773124F2A952E3ED18A58BDB85D1BC0CE5F27","138BDF6E23AC971EB4E626B279DD6A26F057510F1DE394293A5EEA2860DE019B","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 1","Amazon RSA 2048 M04","Amazon Root CA 1","Amazon","Amazon RSA 2048 M04","Amazon","0773124F2A952E3ED18A58BDB85D1BC0CE5F27","138BDF6E23AC971EB4E626B279DD6A26F057510F1DE394293A5EEA2860DE019B","2022 Aug 23","2030 Aug 23","RSA 2048 bits","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDEL
@@ -1273,7 +1273,7 @@ pODIAMKqJoobTBpm/8Q4wGOcSRtshJkYh9J3Tg5gfwmfVXpOXiRQaNrUNyvOr7Py
 kqoSST+uxiOMmsJ3ut6iCoOFF9P1dCABdi2RmNOJccSbmmyrs/ZShQefIjsSnIYo
 9R5L/DFbtaoZ
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M01","Amazon Root CA 2","Amazon","Amazon RSA 4096 M01","Amazon","07731251E87349337F2E259D8429ED578FD5C5","40FE28DC925D1A8A6B8F861863EB57CD30C6776416AB8A99920BAC7C925A4174","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M01","Amazon Root CA 2","Amazon","Amazon RSA 4096 M01","Amazon","07731251E87349337F2E259D8429ED578FD5C5","40FE28DC925D1A8A6B8F861863EB57CD30C6776416AB8A99920BAC7C925A4174","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIGXjCCBEagAwIBAgITB3MSUehzSTN/LiWdhCntV4/VxTANBgkqhkiG9w0BAQwF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAyMB4XDTIyMDgyMzIyMjcxMloXDTMwMDgyMzIyMjcxMlowPDEL
@@ -1310,7 +1310,7 @@ EtwhTJf8rLadwsTUzMuuvOBI2BVeJbpon19xR68A894hxuH/Zdg4MrevF8zpkoBf
 oLPfBKnu50ZagD+YKfhlGlM68hQqgpJTUiNEVAHX9M6funaGqdnOq14dyKNzlNiY
 sLY=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M02","Amazon Root CA 2","Amazon","Amazon RSA 4096 M02","Amazon","0773125B0C34C3C940299A9F04A39E5A52CCD9","2CC39F6789B967B0282AEACA4548F602A1B274E90D260773E9E7B0F7C0F13432","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M02","Amazon Root CA 2","Amazon","Amazon RSA 4096 M02","Amazon","0773125B0C34C3C940299A9F04A39E5A52CCD9","2CC39F6789B967B0282AEACA4548F602A1B274E90D260773E9E7B0F7C0F13432","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIGXjCCBEagAwIBAgITB3MSWww0w8lAKZqfBKOeWlLM2TANBgkqhkiG9w0BAQwF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAyMB4XDTIyMDgyMzIyMjkxM1oXDTMwMDgyMzIyMjkxM1owPDEL
@@ -1347,7 +1347,7 @@ lKvDTDxZvPF4dbEXICNPd51EMGPgETxwboOV+bzWFVI0IWQ8PhZ2VuMPDk2taOMp
 NsuLtlYc2twPb9r/Hvgv7G6+ItpBHZwOVt1oI3pHbjMp7P3pOZSPr6G1WkNy9mX8
 rVc=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M03","Amazon Root CA 2","Amazon","Amazon RSA 4096 M03","Amazon","0773125EAA47CFE4CCFF3C1AA37FBEB02972F7","41BDC074EB9531EC81FEF08D9FFA16536F61FC59789265E95E89A4982AEF3F91","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M03","Amazon Root CA 2","Amazon","Amazon RSA 4096 M03","Amazon","0773125EAA47CFE4CCFF3C1AA37FBEB02972F7","41BDC074EB9531EC81FEF08D9FFA16536F61FC59789265E95E89A4982AEF3F91","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIGXjCCBEagAwIBAgITB3MSXqpHz+TM/zwao3++sCly9zANBgkqhkiG9w0BAQwF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAyMB4XDTIyMDgyMzIyMzAwMVoXDTMwMDgyMzIyMzAwMVowPDEL
@@ -1384,7 +1384,7 @@ XakLpamZ6kNJ7B+RT580z30tde86tceG0+me7NhLaejhjMP+N/0Cq8H5FhBEPZfT
 BVX3tKmRFXlNHjoLMpsoOxThi7qf06Qi8hGjIv0g++n0q28fvSD7qybgqbw9Bj8d
 64s=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M04","Amazon Root CA 2","Amazon","Amazon RSA 4096 M04","Amazon","07731263AF8F9FC16388A2A2E2CFA356730352","3B6FAB0AB11C14EEF9031969E0ADB037C8FCC3366728A6567623D3C26B3632CB","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 2","Amazon RSA 4096 M04","Amazon Root CA 2","Amazon","Amazon RSA 4096 M04","Amazon","07731263AF8F9FC16388A2A2E2CFA356730352","3B6FAB0AB11C14EEF9031969E0ADB037C8FCC3366728A6567623D3C26B3632CB","2022 Aug 23","2030 Aug 23","RSA 4096 bits","SHA384WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIGXjCCBEagAwIBAgITB3MSY6+Pn8FjiKKi4s+jVnMDUjANBgkqhkiG9w0BAQwF
 ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
 b24gUm9vdCBDQSAyMB4XDTIyMDgyMzIyMzEwOFoXDTMwMDgyMzIyMzEwOFowPDEL
@@ -1458,7 +1458,7 @@ TA+1myMBwdh3FVR99iI3szVryaMfa61v3a116oDH4XNKmw2i0JpzvET8PmRzIogz
 +5kLyHmNrP0Gmrhkit8yreoaOF+7emmFomS724OmQy9DOafh22qCRBN+q+Ot9RbH
 1Io=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M01","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M01","Amazon","0773126684D577C0FCF8D3A342BEA86F94FC8F","332B101539FA89CA4E228719FE5287AB6869AF31AB21CBF110F5DD3C5994C1C7","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M01","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M01","Amazon","0773126684D577C0FCF8D3A342BEA86F94FC8F","332B101539FA89CA4E228719FE5287AB6869AF31AB21CBF110F5DD3C5994C1C7","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
@@ -1476,7 +1476,7 @@ VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
 S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
 EH3Ty27f1Q==
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M02","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M02","Amazon","0773126DE2C2FAFD2C47AD88B1566E0182046D","F9693255933B68159D168AA9A247DA1DC66E23C0620338EF7149E48F83B1AE79","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M02","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M02","Amazon","0773126DE2C2FAFD2C47AD88B1566E0182046D","F9693255933B68159D168AA9A247DA1DC66E23C0620338EF7149E48F83B1AE79","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIC1DCCAnmgAwIBAgITB3MSbeLC+v0sR62IsVZuAYIEbTAKBggqhkjOPQQDAjA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzMyNFoXDTMwMDgyMzIyMzMyNFowPTELMAkG
@@ -1494,7 +1494,7 @@ VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSQAwRgIhAKSYEcDcp3kcPMzh
 OIYDWZOLu4InPod4fQhRTmc2zBAgAiEAmwdGE4AuNWhw9N8REhf82rJLNm7h9Myg
 TsR9Wu0bQYU=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M03","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M03","Amazon","077312703D7951FD4EB2D73CAB826AFBAA080D","493E78EEE8CCA1F26E6494ED924985AF3FA9E6110EAA61C3214E8D73B4047316","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M03","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M03","Amazon","077312703D7951FD4EB2D73CAB826AFBAA080D","493E78EEE8CCA1F26E6494ED924985AF3FA9E6110EAA61C3214E8D73B4047316","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIC1DCCAnmgAwIBAgITB3MScD15Uf1Ostc8q4Jq+6oIDTAKBggqhkjOPQQDAjA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzM1NVoXDTMwMDgyMzIyMzM1NVowPTELMAkG
@@ -1512,7 +1512,7 @@ VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSQAwRgIhAMBjj6ntp8W3bWMI
 iYZeJAAon+yi/uXD8Nf861XekorCAiEAxdeoC5is4x11ofWSTW2K+qtgSw3sJ9Bf
 ApsKQ5Y0g9Y=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M04","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M04","Amazon","07731272B752AC8ADCCB0A3027F7DFEC18424A","D241192CCE57D438986723972DD6F18B5A3A3456A708E8F273D147223AB6FA5D","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 3","Amazon ECDSA 256 M04","Amazon Root CA 3","Amazon","Amazon ECDSA 256 M04","Amazon","07731272B752AC8ADCCB0A3027F7DFEC18424A","D241192CCE57D438986723972DD6F18B5A3A3456A708E8F273D147223AB6FA5D","2022 Aug 23","2030 Aug 23","EC secp256r1","ecdsaWithSHA256","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIC0jCCAnmgAwIBAgITB3MScrdSrIrcywowJ/ff7BhCSjAKBggqhkjOPQQDAjA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzQyOFoXDTMwMDgyMzIyMzQyOFowPTELMAkG
@@ -1864,7 +1864,7 @@ gZngQwBAgEwCgYIKoZIzj0EAwMDZwAwZAIwDHtckPyTrRW70R6jJ/vQr0bXtenwG
 70jKck2Rtq3538VHpadXiY8InK3rRYgK9AEAjANuiSw4mWUkKW8q77+SC8anjpKx
 8kML3Ib3iY9z9O458z6z+pdZenF2lW3A2AZZTY=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M01","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M01","Amazon","077312757EF4C3660F08AF2403D3E55435D40B","DFE35C740CF41C0B053E2202EA5AFC2F021F70BF90B26BC861FE1D9A0BFC4F1E","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M01","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M01","Amazon","077312757EF4C3660F08AF2403D3E55435D40B","DFE35C740CF41C0B053E2202EA5AFC2F021F70BF90B26BC861FE1D9A0BFC4F1E","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIDEDCCApagAwIBAgITB3MSdX70w2YPCK8kA9PlVDXUCzAKBggqhkjOPQQDAzA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSA0MB4XDTIyMDgyMzIyMzUwNVoXDTMwMDgyMzIyMzUwNVowPTELMAkG
@@ -1883,7 +1883,7 @@ BggqhkjOPQQDAwNoADBlAjEAhMv1OvCV4GMdPegudRJwkaL9ao2gWqeDeU5YEP8W
 uAcX5sB5pN9nYvUtEVdw09EaAjBhHnlZkT/sa6bIk0gjjJLKjm2jzidOuFP3t87D
 NXSn6SKzVuYYEarg2oYELfF21Bk=
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M02","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M02","Amazon","0773127DFAA6B9E2B95538AA76DDE4307F17C4","A7D15E62C78825919FB59BDE58EFCFB0225B4107DFC60026885420185DC69B63","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M02","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M02","Amazon","0773127DFAA6B9E2B95538AA76DDE4307F17C4","A7D15E62C78825919FB59BDE58EFCFB0225B4107DFC60026885420185DC69B63","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIDETCCApagAwIBAgITB3MSffqmueK5VTiqdt3kMH8XxDAKBggqhkjOPQQDAzA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSA0MB4XDTIyMDgyMzIyMzY1OFoXDTMwMDgyMzIyMzY1OFowPTELMAkG
@@ -1902,7 +1902,7 @@ BggqhkjOPQQDAwNpADBmAjEA2zCG6x0xMlgSXWEGLN8+1XN+OCYF5vj0Z1jtVy+A
 pdLlzuxNt9HBWn3hvqvO2W8KAjEApNdsZOCmk5uZBYiuCSBnDH3jyKhN6dWyuuHW
 9Wj7SxKnOU5+wYWZA0BQAv1KT62i
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M03","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M03","Amazon","0773128034D8CF08CD09FA7AC26FD3DABC9984","F40DA455BE136E0DB31A116FFD3C3002B1EBBC591558493FE630A9C8C9AFAD70","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M03","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M03","Amazon","0773128034D8CF08CD09FA7AC26FD3DABC9984","F40DA455BE136E0DB31A116FFD3C3002B1EBBC591558493FE630A9C8C9AFAD70","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIDETCCApagAwIBAgITB3MSgDTYzwjNCfp6wm/T2ryZhDAKBggqhkjOPQQDAzA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSA0MB4XDTIyMDgyMzIyMzcyN1oXDTMwMDgyMzIyMzcyN1owPTELMAkG
@@ -1921,7 +1921,7 @@ BggqhkjOPQQDAwNpADBmAjEA12yDK9TDTCcwjpK2MtFvVAfDdl+bq0Ev2EkKfPaM
 jSaYE75gHyoPzNxGcBS/X5ALAjEAij/P2XuLreIF6zz6iiyAfSB1Wyo5m+QufINL
 NZ4yKaa26y2yh2npkNSl3ZKKZJ27
 -----END CERTIFICATE-----'"
-"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M04","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M04","Amazon","07731282B8D0EB83B7B3740058DAB497D0BE74","47FD11AD552AB264D7F272770D3B5590AAE145412F4AD6081BDC485298D8E000","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=d960de8d-58e1-49cd-b021-b81d840df468","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=bf97e8d2-eb5b-4702-9635-a1e8fffb0903","BDO International Limited","2025.11.21","","'-----BEGIN CERTIFICATE-----
+"Amazon Trust Services","Amazon Root CA 4","Amazon ECDSA 384 M04","Amazon Root CA 4","Amazon","Amazon ECDSA 384 M04","Amazon","07731282B8D0EB83B7B3740058DAB497D0BE74","47FD11AD552AB264D7F272770D3B5590AAE145412F4AD6081BDC485298D8E000","2022 Aug 23","2030 Aug 23","EC secp384r1","ecdsaWithSHA384","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=f7c097e3-517c-46c7-abed-e86e88eb814d","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=798dc772-1500-4436-b899-bdfbd4eb3483","BDO International Limited","2026.11.24","","'-----BEGIN CERTIFICATE-----
 MIIDEDCCApagAwIBAgITB3MSgrjQ64O3s3QAWNq0l9C+dDAKBggqhkjOPQQDAzA5
 MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
 Um9vdCBDQSA0MB4XDTIyMDgyMzIyMzgwMVoXDTMwMDgyMzIyMzgwMVowPTELMAkG
