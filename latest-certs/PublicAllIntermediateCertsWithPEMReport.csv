@@ -28933,7 +28933,7 @@ mWW4R/nl8MERkyhbXcW+IvqcIIkcM5wlCe68xllqXBn5mJbwIso6lTJmLGrIj0KI
 DuSOCd9xwg+aupwM7cR2lV1Bosu/G4AqG9K64v98V29Tdc+Xl3Q8dgzbZsc6WjCr
 QY9qNfNSmbTJqUEw7lXm
 -----END CERTIFICATE-----'"
-"GlobalSign nv-sa","GlobalSign Root CA","GTS Root R1","GlobalSign Root CA","GlobalSign nv-sa","GTS Root R1","Google Trust Services LLC","77BD0D6CDB36F91AEA210FC4F058D30D","3EE0278DF71FA3C125C4CD487F01D774694E6FC57E0CD94C24EFD769133918E5","2020 Jun 19","2028 Jan 28","RSA 4096 bits","SHA256WithRSA","","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=3d439f62-5004-417d-a604-5449422449f2","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=c3086bc5-d09f-4071-b9d5-b9fc8b478d77","Ernst & Young, LLP","2025.10.30","","'-----BEGIN CERTIFICATE-----
+"GlobalSign nv-sa","GlobalSign Root CA","GTS Root R1","GlobalSign Root CA","GlobalSign nv-sa","GTS Root R1","Google Trust Services LLC","77BD0D6CDB36F91AEA210FC4F058D30D","3EE0278DF71FA3C125C4CD487F01D774694E6FC57E0CD94C24EFD769133918E5","2020 Jun 19","2028 Jan 28","RSA 4096 bits","SHA256WithRSA","","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=3c1c077b-82ba-44e9-98a3-22ea6178933a","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=ec4988e6-e278-41fc-af49-087581a8458e","Ernst & Young, LLP","2026.12.02","","'-----BEGIN CERTIFICATE-----
 MIIFYjCCBEqgAwIBAgIQd70NbNs2+RrqIQ/E8FjTDTANBgkqhkiG9w0BAQsFADBX
 MQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE
 CxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIwMDYx
@@ -28964,7 +28964,7 @@ WprKASOshIArAoyZl+tJaox118fessmXn1hIVw41oeQa1v1vg4Fv74zPl6/AhSrw
 +qduBmpvvYuR7hZL6Dupszfnw0Skfths18dG9ZKb59UhvmaSGZRVbNQpsg3BZlvi
 d0lIKO2d1xozclOzgjXPYovJJIultzkMu34qQb9Sz/yilrbCgj8=
 -----END CERTIFICATE-----'"
-"GlobalSign nv-sa","GlobalSign Root CA","GTS Root R4","GlobalSign Root CA","GlobalSign nv-sa","GTS Root R4","Google Trust Services LLC","7FE530BF331343BEDD821610493D8A1B","76B27B80A58027DC3CF1DA68DAC17010ED93997D0B603E2FADBE85012493B5A7","2023 Nov 15","2028 Jan 28","EC secp384r1","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=3d439f62-5004-417d-a604-5449422449f2","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=c3086bc5-d09f-4071-b9d5-b9fc8b478d77","Ernst & Young, LLP","2025.10.30","","'-----BEGIN CERTIFICATE-----
+"GlobalSign nv-sa","GlobalSign Root CA","GTS Root R4","GlobalSign Root CA","GlobalSign nv-sa","GTS Root R4","Google Trust Services LLC","7FE530BF331343BEDD821610493D8A1B","76B27B80A58027DC3CF1DA68DAC17010ED93997D0B603E2FADBE85012493B5A7","2023 Nov 15","2028 Jan 28","EC secp384r1","SHA256WithRSA","ExtKeyUsageServerAuth,ExtKeyUsageClientAuth","","","","","","","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=3c1c077b-82ba-44e9-98a3-22ea6178933a","https://www.cpacanada.ca/api/getPDFWebTrust?attachmentId=ec4988e6-e278-41fc-af49-087581a8458e","Ernst & Young, LLP","2026.12.02","","'-----BEGIN CERTIFICATE-----
 MIIDejCCAmKgAwIBAgIQf+UwvzMTQ77dghYQST2KGzANBgkqhkiG9w0BAQsFADBX
 MQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE
 CxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIzMTEx
